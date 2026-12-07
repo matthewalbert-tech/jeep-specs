@@ -22,7 +22,7 @@ jobs:
         run: python3 scripts/build.py
       - name: Committed dist/ matches data/
         run: |
-          git diff --exit-code -- dist/jeep-specs.json || {
+          git add -N dist/api && git diff --exit-code -- dist/jeep-specs.json dist/api || {
             echo "dist/ is out of date with data/. Run: python3 scripts/build.py, then commit dist/."
             exit 1
           }

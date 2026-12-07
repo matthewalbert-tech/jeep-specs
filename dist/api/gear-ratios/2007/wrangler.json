@@ -1,0 +1,30 @@
+[
+ {
+  "id": "2007-wrangler-all-3.21",
+  "year": 2007,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.21",
+  "fitment": "offered",
+  "source": "Jeep 2007 Wrangler US sales brochure (scan at auto-brochures.com)",
+  "source_url": "https://www.auto-brochures.com/makes/Jeep/Wrangler/Jeep_US%20Wrangler_2007.pdf",
+  "source_quote": "Axle Ratio — 3.21:1; — 4.10:1 (included with Trailer Tow Group or 4-speed automatic transmission)",
+  "source_retrieved": "2026-12-07",
+  "notes": "The brochure's trim grid does not extract cleanly, so trims are not split out; check the brochure page for which trims get each ratio."
+ },
+ {
+  "id": "2007-wrangler-all-trailer-tow-group-or-4-speed-automatic-transmission-4.10",
+  "year": 2007,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": "Trailer Tow Group or 4-speed automatic transmission",
+  "axle_ratio": "4.10",
+  "fitment": "listed",
+  "source": "Jeep 2007 Wrangler US sales brochure (scan at auto-brochures.com)",
+  "source_url": "https://www.auto-brochures.com/makes/Jeep/Wrangler/Jeep_US%20Wrangler_2007.pdf",
+  "source_quote": "Axle Ratio — 3.21:1; — 4.10:1 (included with Trailer Tow Group or 4-speed automatic transmission)",
+  "source_retrieved": "2026-12-07",
+  "notes": "The brochure's trim grid does not extract cleanly, so trims are not split out; check the brochure page for which trims get each ratio."
+ }
+]

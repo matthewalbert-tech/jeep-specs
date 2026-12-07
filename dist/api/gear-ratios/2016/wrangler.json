@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2016-wrangler-all-3.21",
+  "year": 2016,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.21",
+  "fitment": "standard",
+  "source": "Stellantis 2016 Jeep Wrangler Unlimited specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2016_JP_Wrangler-Unltd_SPahnh2pgts79pmaiq2e3hkbpqun.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon with automatic) 4.10 standard Rubicon with manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": "From the Wrangler Unlimited sheet; no 2016 two-door sheet found (2015 and 2017 two-door sheets list the same ratios)."
+ },
+ {
+  "id": "2016-wrangler-all-3.73",
+  "year": 2016,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "optional",
+  "source": "Stellantis 2016 Jeep Wrangler Unlimited specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2016_JP_Wrangler-Unltd_SPahnh2pgts79pmaiq2e3hkbpqun.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon with automatic) 4.10 standard Rubicon with manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": "From the Wrangler Unlimited sheet; no 2016 two-door sheet found (2015 and 2017 two-door sheets list the same ratios)."
+ },
+ {
+  "id": "2016-wrangler-rubicon-automatic-transmission-3.73",
+  "year": 2016,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": "automatic transmission",
+  "axle_ratio": "3.73",
+  "fitment": "standard",
+  "source": "Stellantis 2016 Jeep Wrangler Unlimited specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2016_JP_Wrangler-Unltd_SPahnh2pgts79pmaiq2e3hkbpqun.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon with automatic) 4.10 standard Rubicon with manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": "From the Wrangler Unlimited sheet; no 2016 two-door sheet found (2015 and 2017 two-door sheets list the same ratios)."
+ },
+ {
+  "id": "2016-wrangler-rubicon-automatic-transmission-4.10",
+  "year": 2016,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": "automatic transmission",
+  "axle_ratio": "4.10",
+  "fitment": "optional",
+  "source": "Stellantis 2016 Jeep Wrangler Unlimited specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2016_JP_Wrangler-Unltd_SPahnh2pgts79pmaiq2e3hkbpqun.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon with automatic) 4.10 standard Rubicon with manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": "From the Wrangler Unlimited sheet; no 2016 two-door sheet found (2015 and 2017 two-door sheets list the same ratios)."
+ },
+ {
+  "id": "2016-wrangler-rubicon-manual-transmission-4.10",
+  "year": 2016,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": "manual transmission",
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2016 Jeep Wrangler Unlimited specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2016_JP_Wrangler-Unltd_SPahnh2pgts79pmaiq2e3hkbpqun.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon with automatic) 4.10 standard Rubicon with manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": "From the Wrangler Unlimited sheet; no 2016 two-door sheet found (2015 and 2017 two-door sheets list the same ratios)."
+ }
+]

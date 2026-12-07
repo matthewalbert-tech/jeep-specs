@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2012-wrangler-all-3.21",
+  "year": 2012,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.21",
+  "fitment": "standard",
+  "source": "Stellantis 2012 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2012_JP_Wrangler_Specs.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon w/automatic) 4.10 standard Rubicon w/manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": "The same sheet's 5-speed automatic section prints 'Axle Ratio 3.06:1'; the 3.21/3.73/4.10 list is repeated in its axle and transfer-case sections"
+ },
+ {
+  "id": "2012-wrangler-all-3.73",
+  "year": 2012,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "optional",
+  "source": "Stellantis 2012 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2012_JP_Wrangler_Specs.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon w/automatic) 4.10 standard Rubicon w/manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2012-wrangler-rubicon-automatic-transmission-3.73",
+  "year": 2012,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": "automatic transmission",
+  "axle_ratio": "3.73",
+  "fitment": "standard",
+  "source": "Stellantis 2012 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2012_JP_Wrangler_Specs.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon w/automatic) 4.10 standard Rubicon w/manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2012-wrangler-rubicon-automatic-transmission-4.10",
+  "year": 2012,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": "automatic transmission",
+  "axle_ratio": "4.10",
+  "fitment": "optional",
+  "source": "Stellantis 2012 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2012_JP_Wrangler_Specs.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon w/automatic) 4.10 standard Rubicon w/manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2012-wrangler-rubicon-manual-transmission-4.10",
+  "year": 2012,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": "manual transmission",
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2012 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2012_JP_Wrangler_Specs.pdf",
+  "source_quote": "Axle Ratio 3.21 standard, 3.73 optional (3.73 standard Rubicon w/automatic) 4.10 standard Rubicon w/manual (optional for automatic)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ }
+]

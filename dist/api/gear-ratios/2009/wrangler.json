@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2009-wrangler-all-manual-transmission-3.21",
+  "year": 2009,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": "manual transmission",
+  "axle_ratio": "3.21",
+  "fitment": "standard",
+  "source": "Jeep 2009 Wrangler US sales brochure (scan at auto-brochures.com)",
+  "source_url": "https://www.auto-brochures.com/makes/Jeep/Wrangler/Jeep_US%20Wrangler_2009.pdf",
+  "source_quote": "6-speed manual 3.21 Std., 3.73 Opt., 4.10 Std. — Rubicon 4-speed automatic 3.73 Std., 4.10 Std. — Rubicon",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2009-wrangler-all-automatic-transmission-3.73",
+  "year": 2009,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": "automatic transmission",
+  "axle_ratio": "3.73",
+  "fitment": "standard",
+  "source": "Jeep 2009 Wrangler US sales brochure (scan at auto-brochures.com)",
+  "source_url": "https://www.auto-brochures.com/makes/Jeep/Wrangler/Jeep_US%20Wrangler_2009.pdf",
+  "source_quote": "6-speed manual 3.21 Std., 3.73 Opt., 4.10 Std. — Rubicon 4-speed automatic 3.73 Std., 4.10 Std. — Rubicon",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2009-wrangler-all-manual-transmission-3.73",
+  "year": 2009,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": "manual transmission",
+  "axle_ratio": "3.73",
+  "fitment": "optional",
+  "source": "Jeep 2009 Wrangler US sales brochure (scan at auto-brochures.com)",
+  "source_url": "https://www.auto-brochures.com/makes/Jeep/Wrangler/Jeep_US%20Wrangler_2009.pdf",
+  "source_quote": "6-speed manual 3.21 Std., 3.73 Opt., 4.10 Std. — Rubicon 4-speed automatic 3.73 Std., 4.10 Std. — Rubicon",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2009-wrangler-rubicon-automatic-transmission-4.10",
+  "year": 2009,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": "automatic transmission",
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Jeep 2009 Wrangler US sales brochure (scan at auto-brochures.com)",
+  "source_url": "https://www.auto-brochures.com/makes/Jeep/Wrangler/Jeep_US%20Wrangler_2009.pdf",
+  "source_quote": "6-speed manual 3.21 Std., 3.73 Opt., 4.10 Std. — Rubicon 4-speed automatic 3.73 Std., 4.10 Std. — Rubicon",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2009-wrangler-rubicon-manual-transmission-4.10",
+  "year": 2009,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": "manual transmission",
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Jeep 2009 Wrangler US sales brochure (scan at auto-brochures.com)",
+  "source_url": "https://www.auto-brochures.com/makes/Jeep/Wrangler/Jeep_US%20Wrangler_2009.pdf",
+  "source_quote": "6-speed manual 3.21 Std., 3.73 Opt., 4.10 Std. — Rubicon 4-speed automatic 3.73 Std., 4.10 Std. — Rubicon",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2023-wrangler-4xe-all-3.45",
+  "year": 2023,
+  "model": "Wrangler 4xe",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.45",
+  "fitment": "offered",
+  "source": "Stellantis 2023 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2023_JP_Wrangler_4xe_SPb9s70o4738kc7kta1ao1ehmjt6.pdf",
+  "source_quote": "Axle ratios 3.45, 3.73 (Sahara 4xe), 4.10 (Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2023-wrangler-4xe-sahara-4xe-3.73",
+  "year": 2023,
+  "model": "Wrangler 4xe",
+  "trim": "Sahara 4xe",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "listed",
+  "source": "Stellantis 2023 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2023_JP_Wrangler_4xe_SPb9s70o4738kc7kta1ao1ehmjt6.pdf",
+  "source_quote": "Axle ratios 3.45, 3.73 (Sahara 4xe), 4.10 (Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2023-wrangler-4xe-willys-4xe-3.73",
+  "year": 2023,
+  "model": "Wrangler 4xe",
+  "trim": "Willys 4xe",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "listed",
+  "source": "Stellantis 2023 Jeep Wrangler 4xe (Rubicon 20th Anniversary edition) specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2023_JP_Wrangler_4xe_20th_SP.pdf",
+  "source_quote": "Axle ratios 3.73 (Willys 4xe, Sahara 4xe), 4.10 (Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": "From the 20th Anniversary edition of the 2023 4xe sheet; its Sahara and Rubicon ratios match the main sheet."
+ },
+ {
+  "id": "2023-wrangler-4xe-rubicon-4xe-4.10",
+  "year": 2023,
+  "model": "Wrangler 4xe",
+  "trim": "Rubicon 4xe",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "listed",
+  "source": "Stellantis 2023 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2023_JP_Wrangler_4xe_SPb9s70o4738kc7kta1ao1ehmjt6.pdf",
+  "source_quote": "Axle ratios 3.45, 3.73 (Sahara 4xe), 4.10 (Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ }
+]

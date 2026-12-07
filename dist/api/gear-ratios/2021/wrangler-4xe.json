@@ -1,0 +1,44 @@
+[
+ {
+  "id": "2021-wrangler-4xe-all-3.73",
+  "year": 2021,
+  "model": "Wrangler 4xe",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "listed",
+  "source": "Stellantis 2021 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2021_JP_Wrangler_4xe_SP3oj78skon97eivshempg1eg8in.pdf",
+  "source_quote": "Axle ratios 3.73 (4xe and Sahara 4xe) or 4.10 (Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": "Empty trim = the base '4xe' trim as the sheet names it."
+ },
+ {
+  "id": "2021-wrangler-4xe-sahara-4xe-3.73",
+  "year": 2021,
+  "model": "Wrangler 4xe",
+  "trim": "Sahara 4xe",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "listed",
+  "source": "Stellantis 2021 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2021_JP_Wrangler_4xe_SP3oj78skon97eivshempg1eg8in.pdf",
+  "source_quote": "Axle ratios 3.73 (4xe and Sahara 4xe) or 4.10 (Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": "Empty trim = the base '4xe' trim as the sheet names it."
+ },
+ {
+  "id": "2021-wrangler-4xe-rubicon-4xe-4.10",
+  "year": 2021,
+  "model": "Wrangler 4xe",
+  "trim": "Rubicon 4xe",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "listed",
+  "source": "Stellantis 2021 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2021_JP_Wrangler_4xe_SP3oj78skon97eivshempg1eg8in.pdf",
+  "source_quote": "Axle ratios 3.73 (4xe and Sahara 4xe) or 4.10 (Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": "Empty trim = the base '4xe' trim as the sheet names it."
+ }
+]

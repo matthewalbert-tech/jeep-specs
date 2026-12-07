@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2006-wrangler-sport-3.73",
+  "year": 2006,
+  "model": "Wrangler",
+  "trim": "Sport",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "optional",
+  "source": "Stellantis media press kit: 2006 Jeep Wrangler",
+  "source_url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=1610",
+  "source_quote": "Standard features on the 2006 Jeep Wrangler Sport; Optional features include bodyside steps, black vinyl spare tire cover, lockable add-a-trunk, six-disc in-dash CD player, four-wheel anti-lock brakes (ABS), 3.73 axle ratio",
+  "source_retrieved": "2026-12-07",
+  "notes": "Source is a press release, not a full spec table: only ratios it names are listed"
+ },
+ {
+  "id": "2006-wrangler-unlimited-3.73",
+  "year": 2006,
+  "model": "Wrangler",
+  "trim": "Unlimited",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "standard",
+  "source": "Stellantis media press kit: 2006 Jeep Wrangler",
+  "source_url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=1610",
+  "source_quote": "The 2006 Jeep Wrangler Unlimited model includes the 4.0-liter Power Tech I-6 engine with the six-speed manual transmission, four-wheel disc brakes, Trac-Lok differential, 3.73 axle ratio",
+  "source_retrieved": "2026-12-07",
+  "notes": "Source is a press release, not a full spec table: only ratios it names are listed"
+ },
+ {
+  "id": "2006-wrangler-rubicon-4.11",
+  "year": 2006,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": null,
+  "axle_ratio": "4.11",
+  "fitment": "standard",
+  "source": "Stellantis media press kit: 2006 Jeep Wrangler",
+  "source_url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=1610",
+  "source_quote": "The 2006 Jeep Wrangler Rubicon is the ulimate Jeep for extreme off-roading; Dana 44 heavy-duty front and rear axles, 4.11 axle ratio",
+  "source_retrieved": "2026-12-07",
+  "notes": "Jeep's 2006 press kit writes 4.11; earlier TJ Rubicon material writes 4.10; Source is a press release, not a full spec table: only ratios it names are listed"
+ },
+ {
+  "id": "2006-wrangler-unlimited-rubicon-4.11",
+  "year": 2006,
+  "model": "Wrangler",
+  "trim": "Unlimited Rubicon",
+  "condition": null,
+  "axle_ratio": "4.11",
+  "fitment": "standard",
+  "source": "Stellantis media press kit: 2006 Jeep Wrangler",
+  "source_url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=1610",
+  "source_quote": "the 2006 Jeep Wrangler Unlimited Rubicon includes diamond-plate sill guards, four-wheel disc brakes, Dana 44 heavy-duty front and rear axles, 4.11 axle ratio",
+  "source_retrieved": "2026-12-07",
+  "notes": "Jeep's 2006 press kit writes 4.11; earlier TJ Rubicon material writes 4.10; Source is a press release, not a full spec table: only ratios it names are listed"
+ }
+]

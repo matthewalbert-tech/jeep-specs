@@ -1,0 +1,30 @@
+[
+ {
+  "id": "2022-wrangler-4xe-sahara-4xe-3.73",
+  "year": 2022,
+  "model": "Wrangler 4xe",
+  "trim": "Sahara 4xe",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "listed",
+  "source": "Stellantis 2022 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2022_JP_Wrangler_SP.pdf",
+  "source_quote": "Axle ratios 3.45, 3.73 (EcoDiesel, Sahara 4xe, Rubicon 392), 4.10 (Rubicon, Rubicon 4xe), 4.56 (opt Rubicon and Rubicon 392), 4.88 (opt Rubicon 3.6L)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2022-wrangler-4xe-rubicon-4xe-4.10",
+  "year": 2022,
+  "model": "Wrangler 4xe",
+  "trim": "Rubicon 4xe",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "listed",
+  "source": "Stellantis 2022 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2022_JP_Wrangler_SP.pdf",
+  "source_quote": "Axle ratios 3.45, 3.73 (EcoDiesel, Sahara 4xe, Rubicon 392), 4.10 (Rubicon, Rubicon 4xe), 4.56 (opt Rubicon and Rubicon 392), 4.88 (opt Rubicon 3.6L)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ }
+]

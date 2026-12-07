@@ -1,0 +1,30 @@
+[
+ {
+  "id": "2004-wrangler-unlimited-3.73",
+  "year": 2004,
+  "model": "Wrangler",
+  "trim": "Unlimited",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "standard",
+  "source": "Stellantis media press kit: 2004 1/2 Jeep Wrangler Unlimited",
+  "source_url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=429",
+  "source_quote": "Also standard on the Wrangler Unlimited are a Dana 30 front axle, a rear heavy-duty Dana 44 axle; high-pressure gas-charged shock absorbers with a 3.73 axle ratio",
+  "source_retrieved": "2026-12-07",
+  "notes": "Source is a press release, not a full spec table: only ratios it names are listed"
+ },
+ {
+  "id": "2004-wrangler-rubicon-4.10",
+  "year": 2004,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis media press kit: 2003-2004 Jeep Wrangler Rubicon",
+  "source_url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=385",
+  "source_quote": "the Jeep Wrangler Rubicon model features Tru-Lok TM locking front and rear differentials, front and rear Dana model 44 axles; Dana model 44 axles with 4.10:1 ratios for both front and rear",
+  "source_retrieved": "2026-12-07",
+  "notes": "Source is a press release, not a full spec table: only ratios it names are listed"
+ }
+]

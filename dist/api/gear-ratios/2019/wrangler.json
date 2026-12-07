@@ -1,0 +1,30 @@
+[
+ {
+  "id": "2019-wrangler-all-3.45",
+  "year": 2019,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.45",
+  "fitment": "standard",
+  "source": "Stellantis 2019 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_JP_Wrangler_SPmk1alba10mregeqq9v39oek881.pdf",
+  "source_quote": "Axle Ratio 3.45 standard 4.10 standard Rubicon; Axle Ratios 3.45, 4.10",
+  "source_retrieved": "2026-12-07",
+  "notes": "A second transfer-case section of the sheet says 4.10 standard Rubicon with manual (optional for automatic)."
+ },
+ {
+  "id": "2019-wrangler-rubicon-4.10",
+  "year": 2019,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2019 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_JP_Wrangler_SPmk1alba10mregeqq9v39oek881.pdf",
+  "source_quote": "Axle Ratio 3.45 standard 4.10 standard Rubicon; Axle Ratios 3.45, 4.10",
+  "source_retrieved": "2026-12-07",
+  "notes": "A second transfer-case section of the sheet says 4.10 standard Rubicon with manual (optional for automatic)."
+ }
+]

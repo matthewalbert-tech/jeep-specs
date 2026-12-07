@@ -1,0 +1,30 @@
+[
+ {
+  "id": "2018-wrangler-all-3.45",
+  "year": 2018,
+  "model": "Wrangler",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.45",
+  "fitment": "standard",
+  "source": "Stellantis 2018 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2018_JP_Wrangler_SPqqqbu093eu5bvdt6d69jkbljjo.pdf",
+  "source_quote": "Axle Ratio 3.45 standard 4.10 standard Rubicon (Rock-Trac transfer case section); Axle Ratios 3.45, 4.10 (Axles section)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2018-wrangler-rubicon-4.10",
+  "year": 2018,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2018 Jeep Wrangler specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2018_JP_Wrangler_SPqqqbu093eu5bvdt6d69jkbljjo.pdf",
+  "source_quote": "Axle Ratio 3.45 standard 4.10 standard Rubicon (Rock-Trac transfer case section); Axle Ratios 3.45, 4.10 (Axles section)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ }
+]

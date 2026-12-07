@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2027-gladiator-all-3.73",
+  "year": 2027,
+  "model": "Gladiator",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "offered",
+  "source": "Stellantis 2027 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2027_JP_Gladiator_SPvb1v7rmnltr6r0ere808afspm0.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max Trailer Tow Group, Mojave, Rubicon), 4.56 with 35-Inch Tire Package",
+  "source_retrieved": "2026-12-07",
+  "notes": "Gladiator sheet lists 3.73 and 4.10 front and rear; trims not named for 4.10 are not stated, check the sheet"
+ },
+ {
+  "id": "2027-gladiator-mojave-4.10",
+  "year": 2027,
+  "model": "Gladiator",
+  "trim": "Mojave",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2027 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2027_JP_Gladiator_SPvb1v7rmnltr6r0ere808afspm0.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max Trailer Tow Group, Mojave, Rubicon), 4.56 with 35-Inch Tire Package",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2027-gladiator-rubicon-4.10",
+  "year": 2027,
+  "model": "Gladiator",
+  "trim": "Rubicon",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2027 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2027_JP_Gladiator_SPvb1v7rmnltr6r0ere808afspm0.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max Trailer Tow Group, Mojave, Rubicon), 4.56 with 35-Inch Tire Package",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2027-gladiator-sport-max-tow-package-4.10",
+  "year": 2027,
+  "model": "Gladiator",
+  "trim": "Sport",
+  "condition": "Max Tow package",
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2027 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2027_JP_Gladiator_SPvb1v7rmnltr6r0ere808afspm0.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max Trailer Tow Group, Mojave, Rubicon), 4.56 with 35-Inch Tire Package",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2027-gladiator-all-35-inch-tire-package-4.56",
+  "year": 2027,
+  "model": "Gladiator",
+  "trim": null,
+  "condition": "35-Inch Tire Package",
+  "axle_ratio": "4.56",
+  "fitment": "listed",
+  "source": "Stellantis 2027 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2027_JP_Gladiator_SPvb1v7rmnltr6r0ere808afspm0.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max Trailer Tow Group, Mojave, Rubicon), 4.56 with 35-Inch Tire Package",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2024-gladiator-all-3.73",
+  "year": 2024,
+  "model": "Gladiator",
+  "trim": null,
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "offered",
+  "source": "Stellantis 2024 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2024_JP_Gladiator_SPqsblublp94vcjnfthqnmb0dt0q.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max. Tow, Mojave, Rubicon)",
+  "source_retrieved": "2026-12-07",
+  "notes": "Gladiator sheet lists 3.73 and 4.10 front and rear; trims not named for 4.10 are not stated, check the sheet"
+ },
+ {
+  "id": "2024-gladiator-mojave-4.10",
+  "year": 2024,
+  "model": "Gladiator",
+  "trim": "Mojave",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2024 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2024_JP_Gladiator_SPqsblublp94vcjnfthqnmb0dt0q.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max. Tow, Mojave, Rubicon)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2024-gladiator-rubicon-4.10",
+  "year": 2024,
+  "model": "Gladiator",
+  "trim": "Rubicon",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2024 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2024_JP_Gladiator_SPqsblublp94vcjnfthqnmb0dt0q.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max. Tow, Mojave, Rubicon)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2024-gladiator-sport-max-tow-package-4.10",
+  "year": 2024,
+  "model": "Gladiator",
+  "trim": "Sport",
+  "condition": "Max Tow package",
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis 2024 Jeep Gladiator specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2024_JP_Gladiator_SPqsblublp94vcjnfthqnmb0dt0q.pdf",
+  "source_quote": "Axle ratios 3.73, 4.10 (standard on Sport Max. Tow, Mojave, Rubicon)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ }
+]

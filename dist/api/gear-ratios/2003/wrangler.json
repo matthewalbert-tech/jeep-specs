@@ -1,0 +1,16 @@
+[
+ {
+  "id": "2003-wrangler-rubicon-4.10",
+  "year": 2003,
+  "model": "Wrangler",
+  "trim": "Rubicon",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "standard",
+  "source": "Stellantis media press kit: 2003-2004 Jeep Wrangler Rubicon",
+  "source_url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=385",
+  "source_quote": "the Jeep Wrangler Rubicon model features Tru-Lok TM locking front and rear differentials, front and rear Dana model 44 axles; Dana model 44 axles with 4.10:1 ratios for both front and rear",
+  "source_retrieved": "2026-12-07",
+  "notes": "Source is a press release, not a full spec table: only ratios it names are listed"
+ }
+]

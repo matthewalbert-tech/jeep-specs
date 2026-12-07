@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Turn data/*.csv into dist/jeep-specs.json and dist/jeep-specs.sqlite.
+"""Turn data/*.csv into dist/jeep-specs.json, dist/jeep-specs.sqlite and a
+small per-vehicle split for apps: dist/api/gear-ratios/{year}/{model-slug}.json
+(e.g. 2015/wrangler.json, 2023/wrangler-4xe.json), each a list of that
+year + model's gear_ratios rows, plus dist/api/gear-ratios/index.json.
 
 Runs validate first and refuses to build bad data.
 Numbers become numbers; empty cells become null.
@@ -9,6 +12,8 @@ Usage: python3 scripts/build.py
 import csv
 import json
 import pathlib
+import re
+import shutil
 import sqlite3
 import sys
 
@@ -34,6 +39,28 @@ def typed(rows, props):
                 clean[col] = raw
         out.append(clean)
     return out
+
+
+def slug(model):
+    """'Wrangler 4xe' -> 'wrangler-4xe'; the app builds the same slug from the model name."""
+    return re.sub(r"[^a-z0-9]+", "-", model.lower()).strip("-")
+
+
+def write_split(dist, rows):
+    """One small JSON file per year + model, so a chat fetches ~2 KB, not the whole table."""
+    api = dist / "api" / "gear-ratios"
+    shutil.rmtree(api, ignore_errors=True)  # no stale files for rows that were removed
+    groups = {}
+    for r in rows:
+        groups.setdefault((r["year"], slug(r["model"])), []).append(r)
+    for (year, s), group in sorted(groups.items()):
+        (api / str(year)).mkdir(parents=True, exist_ok=True)
+        (api / str(year) / f"{s}.json").write_text(json.dumps(group, indent=1, ensure_ascii=False) + "\n")
+    index = {}
+    for year, s in sorted(groups):
+        index.setdefault(str(year), []).append(s)
+    (api / "index.json").write_text(json.dumps(index, indent=1) + "\n")
+    return len(groups)
 
 
 def main():
@@ -66,6 +93,8 @@ def main():
             [[r[c] for c in cols] for r in rows])
     con.commit()
     con.close()
+    files = write_split(dist, tables["gear_ratios"][2])
+    print(f"built {files} per-vehicle files -> dist/api/gear-ratios/")
     for name, (_, _, rows) in tables.items():
         print(f"built {name}: {len(rows)} rows -> dist/jeep-specs.json, dist/jeep-specs.sqlite")
     return 0

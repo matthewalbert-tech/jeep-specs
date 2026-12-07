@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2025-wrangler-4xe-high-altitude-4xe-3.73",
+  "year": 2025,
+  "model": "Wrangler 4xe",
+  "trim": "High Altitude 4xe",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "listed",
+  "source": "Stellantis 2025 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2025_JP_Wrangler_4xe_SPkb1tfmauesgcoimlg0advnlobp.pdf",
+  "source_quote": "Axle ratios 3.73 (Sport S 4xe, Sahara 4xe, High Altitude 4xe), 4.10 (Willys 4xe, Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2025-wrangler-4xe-sahara-4xe-3.73",
+  "year": 2025,
+  "model": "Wrangler 4xe",
+  "trim": "Sahara 4xe",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "listed",
+  "source": "Stellantis 2025 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2025_JP_Wrangler_4xe_SPkb1tfmauesgcoimlg0advnlobp.pdf",
+  "source_quote": "Axle ratios 3.73 (Sport S 4xe, Sahara 4xe, High Altitude 4xe), 4.10 (Willys 4xe, Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2025-wrangler-4xe-sport-s-4xe-3.73",
+  "year": 2025,
+  "model": "Wrangler 4xe",
+  "trim": "Sport S 4xe",
+  "condition": null,
+  "axle_ratio": "3.73",
+  "fitment": "listed",
+  "source": "Stellantis 2025 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2025_JP_Wrangler_4xe_SPkb1tfmauesgcoimlg0advnlobp.pdf",
+  "source_quote": "Axle ratios 3.73 (Sport S 4xe, Sahara 4xe, High Altitude 4xe), 4.10 (Willys 4xe, Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2025-wrangler-4xe-rubicon-4xe-4.10",
+  "year": 2025,
+  "model": "Wrangler 4xe",
+  "trim": "Rubicon 4xe",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "listed",
+  "source": "Stellantis 2025 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2025_JP_Wrangler_4xe_SPkb1tfmauesgcoimlg0advnlobp.pdf",
+  "source_quote": "Axle ratios 3.73 (Sport S 4xe, Sahara 4xe, High Altitude 4xe), 4.10 (Willys 4xe, Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ },
+ {
+  "id": "2025-wrangler-4xe-willys-4xe-4.10",
+  "year": 2025,
+  "model": "Wrangler 4xe",
+  "trim": "Willys 4xe",
+  "condition": null,
+  "axle_ratio": "4.10",
+  "fitment": "listed",
+  "source": "Stellantis 2025 Jeep Wrangler 4xe specifications sheet",
+  "source_url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2025_JP_Wrangler_4xe_SPkb1tfmauesgcoimlg0advnlobp.pdf",
+  "source_quote": "Axle ratios 3.73 (Sport S 4xe, Sahara 4xe, High Altitude 4xe), 4.10 (Willys 4xe, Rubicon 4xe)",
+  "source_retrieved": "2026-12-07",
+  "notes": null
+ }
+]
