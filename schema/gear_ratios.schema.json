@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One row of data/gear_ratios.csv: one axle (gear) ratio Jeep lists for a year + model (+ trim or condition)",
+  "description": "fitment: standard = the sheet says standard; optional = the sheet says opt; listed = the sheet names the trim/condition with no qualifier; offered = the sheet lists the ratio without naming a trim. Empty trim = applies to the model generally.",
+  "type": "object",
+  "required": ["id", "year", "model", "axle_ratio", "fitment", "source", "source_url", "source_quote", "source_retrieved"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$"},
+    "year": {"type": "integer", "minimum": 1941, "maximum": 2030},
+    "model": {"type": "string", "minLength": 1},
+    "trim": {"type": "string"},
+    "condition": {"type": "string"},
+    "axle_ratio": {"type": "string", "pattern": "^\\d\\.\\d{2}$"},
+    "fitment": {"type": "string", "enum": ["standard", "optional", "listed", "offered"]},
+    "source": {"type": "string", "minLength": 1},
+    "source_url": {"type": "string", "pattern": "^https?://"},
+    "source_quote": {"type": "string", "minLength": 10},
+    "source_retrieved": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "notes": {"type": "string"}
+  },
+  "x-must-appear-in": {
+    "axle_ratio": "source_quote",
+    "trim": "source_quote"
+  }
+}

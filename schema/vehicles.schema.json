@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One row of data/vehicles.csv",
+  "description": "Every value is a string in the CSV; numbers are checked as numbers. Empty string means unknown.",
+  "type": "object",
+  "required": ["id", "year", "model", "drive", "powertrain", "source", "source_url", "source_retrieved"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$"},
+    "year": {"type": "integer", "minimum": 1941, "maximum": 2030},
+    "model": {"type": "string", "minLength": 1},
+    "epa_model_name": {"type": "string"},
+    "body_class": {"type": "string"},
+    "engine_liters": {"type": "number", "minimum": 0.5, "maximum": 10},
+    "cylinders": {"type": "integer", "enum": [3, 4, 5, 6, 8, 10, 12]},
+    "aspiration": {"type": "string", "enum": ["natural", "turbo", "supercharged"]},
+    "fuel_type": {"type": "string"},
+    "powertrain": {"type": "string", "enum": ["gas", "diesel", "flex_fuel", "hybrid", "plug_in_hybrid", "electric"]},
+    "transmission": {"type": "string"},
+    "drive": {"type": "string", "enum": ["4WD", "4WD_part_time", "4WD_or_AWD", "AWD", "RWD", "FWD", "2WD"]},
+    "mpg_city": {"type": "integer", "minimum": 1, "maximum": 200},
+    "mpg_highway": {"type": "integer", "minimum": 1, "maximum": 200},
+    "mpg_combined": {"type": "integer", "minimum": 1, "maximum": 200},
+    "mpg_unit": {"type": "string", "enum": ["mpg", "mpge"]},
+    "electric_range_miles": {"type": "number", "minimum": 1, "maximum": 600},
+    "horsepower": {"type": "integer", "minimum": 20, "maximum": 1500},
+    "torque_lbft": {"type": "integer", "minimum": 20, "maximum": 1500},
+    "power_source_url": {"type": "string", "pattern": "^https?://"},
+    "source": {"type": "string", "minLength": 1},
+    "source_url": {"type": "string", "pattern": "^https?://"},
+    "source_retrieved": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "notes": {"type": "string"}
+  },
+  "x-needs-source": {
+    "horsepower": "power_source_url",
+    "torque_lbft": "power_source_url"
+  }
+}
